@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Mali:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f6f1ec;
+    font-family:'Mali', cursive;
+    padding:20px;
+}
+
+/* 🔥 กรอบใหม่: กว้างขึ้น + สไตล์เดียวกัน */
+.card{
+    width:90%;
+    max-width:650px;   /* ขยายให้กว้างขึ้น */
+    background:white;
+    padding:50px 45px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    animation:fadeIn 1s ease;
+}
+
+.title{
+    font-size:80px;
+    font-weight:bold;
+    color:#111;
+}
+
+.subtitle{
+    font-size:58px;
+    margin-bottom:20px;
+    color:#111;
+}
+
+.cake img{
+    width:230px;
+    margin:20px 0;
+    animation:float 2s ease-in-out infinite;
+}
+
+/* 🔥 ทำข้อความให้ดูเป็น block เดียว อ่านง่ายขึ้น */
+.message{
+    margin-top:15px;
+    font-size:20px;
+    line-height:2;
+    color:#222;
+    text-align:left;        /* ให้ดูเป็นจดหมาย */
+    background:#faf7f5;     /* เพิ่มพื้นอ่อน */
+    padding:25px;
+    border-radius:18px;
+}
+
+/* animation */
+@keyframes float{
+    0%,100%{ transform:translateY(0); }
+    50%{ transform:translateY(-8px); }
+}
+
+@keyframes fadeIn{
+    from{ opacity:0; transform:translateY(20px); }
+    to{ opacity:1; transform:translateY(0); }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="title">Happy</div>
+    <div class="subtitle">Birthday</div>
+
+    <div class="cake">
+        <img src="Cake.jpg" alt="Birthday Cake">
+    </div>
+
+    <!-- ข้อความเดิม ไม่แตะ -->
+    <div class="message">
+        เจ้จิ๋วแก่แล้วเฮ้ยเกิดแล้ว <br>
+        ขอให้เป็น 17 ขวบที่ดีนะ <br>
+        มีความสุขมากๆ ยิ้มเยอะๆ ไม่เจ็บไม่ป่วย กินอิ่มนอนหลับ ขอให้ทุกๆวันเป็นวันที่ดีของจิว ขอให้จิวไม่ต้องเสียใจกับอะไรเลย สมหวังในทุกๆเรื่อง ได้ทำในสิ่งที่ชอบที่รักไปนานๆ ได้ใช้ชีวิตในแบบที่อยากใช้ ขอให้เธอได้เป็นลูกช้างสมใจ <br>
+        แย้วก็มีแต่คนดีๆความรักดีๆเข้ามาในชีวิตแล้วก็ขอให้เจอแต่คนใจดี<br>
+        <br>
+
+        รักตัวเองเยอะๆนะสำหรับนี่เธอเก่งมากถ้าเหนื่อยก็พักบ้างนะนี่เชื่อว่าวันที่ยากๆวันที่เธอเหนื่อยท้อเสียใจเธอก็จะผ่านไปได้ ถ้าเหนื่อยเล่าให้นี่ฟังบ้างก็ได้นะ ปลอบไม่ค่อยเก่งพูดก็ไม่ค่อยเก่ง แต่พร้อมซัพพร้อมรับฟังเธอเสมอนะ
+        <br><br><br>
+
+        ปีหนึ่งแย้วที่ได้รู้จักกัน เหลืออีก1ปีกว่าๆเองที่จะได้อยู่ด้วยกันดีใจที่ได้รู้จักเธอนะเธอสอนอะไรชั้นหลายอย่างมาก ละก็ๆอยู่กะเธอชั้นมีความสุขมากรู้สึกโชคดีมากที่ได้มารู็จักเตง  ถ้าไม่โอเครเมื่อไหร่เธอหันมาหาชั้นได้ตลอดนะอยู่ตรงนี้เสมองับเตง นั้นแหละเขินง่ะชั้นพูดไม่เก่ง แต่รักเธอมากนะ <br>
+
+        สุดท้ายละถ้าจิวไม่พอใจอะไรหรือชั้นทำอะไรผิดทำอะไรไม่ดี จิวเตือนจิวบอกเค้าด้วยนะ เค้าไม่อยากเสียเธอไปเยย<br>
+    </div>
+
+</div>
+
+</body>
+</html>

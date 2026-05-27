@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For You</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Mali:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f6f1ec;
+    font-family:'Mali', cursive;
+    padding:20px;
+    overflow:hidden;
+}
+
+.container{
+    width:420px;
+    background:white;
+    padding:45px 35px;
+    border-radius:25px;
+    text-align:center;
+    position:relative;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* หัวใจพื้นหลัง */
+.bg-heart{
+    position:absolute;
+    color:#d8b7b7;
+    opacity:0.25;
+    font-size:25px;
+    animation:float 8s linear infinite;
+}
+
+.bg-heart:nth-child(1){ left:10%; animation-delay:0s; }
+.bg-heart:nth-child(2){ left:30%; animation-delay:2s; }
+.bg-heart:nth-child(3){ left:70%; animation-delay:4s; }
+.bg-heart:nth-child(4){ left:90%; animation-delay:6s; }
+
+@keyframes float{
+    from{ transform:translateY(100vh); }
+    to{ transform:translateY(-120px); }
+}
+
+.title{
+    font-size:52px;
+    color:#5b4b4b;
+    margin-bottom:12px;
+}
+
+.subtitle{
+    font-size:22px;
+    color:#8b7b7b;
+    margin-bottom:40px;
+}
+
+.envelope{
+    width:240px;
+    cursor:pointer;
+    transition:0.4s;
+}
+
+.envelope:hover{
+    transform:translateY(-10px) scale(1.03);
+}
+
+.bottom-text{
+    margin-top:35px;
+    font-size:18px;
+    color:#9b8b8b;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="bg-heart">♡</div>
+<div class="bg-heart">♡</div>
+<div class="bg-heart">♡</div>
+<div class="bg-heart">♡</div>
+
+<div class="container">
+
+    <div class="title">มีอะไรจะให้</div>
+
+    <div class="subtitle">กดจดหมายเพื่อเปิดดู 👇🏻👇🏻</div>
+
+    <img src="image(2).png" class="envelope" onclick="openLetter()">
+
+    <div class="bottom-text">กดจดหมายเพื่อเปิดดู ☝🏻☝🏻</div>
+
+</div>
+
+<script>
+function openLetter(){
+    window.location.href = "birthday.html";
+}
+</script>
+
+</body>
+</html>
+
+<audio id="bgm" loop>
+    <source src="hbd.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+document.addEventListener("click", function () {
+    const music = document.getElementById("bgm");
+    music.play();
+}, { once: true });
+</script>
