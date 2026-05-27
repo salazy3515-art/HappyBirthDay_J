@@ -106,22 +106,24 @@ body{
 
 </div>
 
+<audio id="bgm">
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
 <script>
 function openLetter(){
-    window.location.href = "birthday.html";
+
+    // เล่นเพลง
+    const music = document.getElementById("bgm");
+    music.play();
+
+    // รอแล้วค่อยเปิดหน้าใหม่
+    setTimeout(() => {
+        window.location.href = "birthday.html";
+    }, 500);
 }
 </script>
 
 </body>
 </html>
 
-<audio id="bgm" loop>
-    <source src="hbd.mp3" type="audio/mpeg">
-</audio>
-
-<script>
-document.addEventListener("click", function () {
-    const music = document.getElementById("bgm");
-    music.play();
-}, { once: true });
-</script>
